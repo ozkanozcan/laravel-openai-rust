@@ -8,7 +8,7 @@ client for [Laravel Rust](https://laravel.com/rust) that also works without the 
 
 A community package, not an official Laravel package.
 
-> **Beta notice.** Laravel Rust (`laravel-rust` 0.1.x) is in beta and its API may change before 1.0. All framework
+> **Beta notice.** Laravel Rust (`laravel-rust` 0.1.x and 0.2.x) is in beta and its API may change before 1.0. All framework
 > code lives in the `integration` module behind the `laravel` feature. The core client does not depend on it.
 
 ## Installation
