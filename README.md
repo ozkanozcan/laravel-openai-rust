@@ -8,6 +8,16 @@ client for [Laravel Rust](https://laravel.com/rust) that also works without the 
 
 A community package, not an official Laravel package.
 
+## When to use this or the Laravel AI SDK
+
+Laravel Rust 0.5 ships an official [AI SDK](https://laravel.com/rust/docs/ai) behind the `ai` feature. It gives one
+API for several providers (Anthropic, OpenAI, Gemini, Laravel Cloud and others) with agents, tools, structured output
+and streaming. If you want to prompt a model and may change provider later, use the AI SDK.
+
+Use this package when you need the OpenAI API itself: Assistants, Threads, Runs, Vector stores, Files, Fine-tuning,
+Batches, Moderations, or a request the OpenAI reference documents and a provider-neutral API does not expose. It also
+works without the framework. The two can run in the same application.
+
 > **Beta notice.** Laravel Rust (`laravel-rust` 0.1.x to 0.5.x) is in beta and its API may change before 1.0. All framework
 > code lives in the `integration` module behind the `laravel` feature. The core client does not depend on it.
 
